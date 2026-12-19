@@ -82,6 +82,8 @@ The README includes the full troubleshooting log from a database connection fail
 
 `Terraform` · `AWS` · `VPC` · `ALB` · `Auto Scaling` · `RDS` · `OIDC`
 
+📄 [One-page case study](https://github.com/0dow0ri7s3/epicbook-ha-infra-terraform/blob/main/docs/CASE_STUDY.md) — problem, architecture decisions, and the debugging story, written for non-technical readers too.
+
 ---
 
 ## Stack
